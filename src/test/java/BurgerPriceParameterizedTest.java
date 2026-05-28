@@ -1,4 +1,4 @@
-import io.qameta.allure.junit4.DisplayName;
+
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
@@ -36,7 +36,7 @@ public class BurgerPriceParameterizedTest {
     }
 
     @Test
-    @DisplayName("Параметризованный тест расчета стоимости бургера")
+    //Параметризованный тест расчета стоимости бургера
     public void getPriceTest() {
         Burger burger = new Burger();
 
